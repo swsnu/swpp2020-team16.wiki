@@ -1,5 +1,6 @@
 # Revision History
 
+[author[chullino] updated wiki at date[2020 Wed Oct 28 06:39:48]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/de85b774c7bce67412d73b3c3d7cc3d855798750)<br/>
 [author[chullino] updated wiki at date[2020 Wed Oct 28 06:27:02]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/e715ddfcdcc20f621a9496cec2e1422796d3de85)<br/>
 [author[chullino] updated wiki at date[2020 Wed Oct 28 06:07:28]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/a4025ac710d222d3263318df0382bf4c54465182)<br/>
 [author[chullino] updated wiki at date[2020 Wed Oct 28 02:38:49]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/975429ccc8eae78a517d5d12732a79f20c105578)<br/>
