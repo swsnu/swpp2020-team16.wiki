@@ -1,11 +1,6 @@
 # Coding MBTI
 ### Requirements and Specification Document
-author-[Kwon,] date-[2020 Tue Oct 27 19:22:22]<br/>
-author-[Kwon,] date-[2020 Tue Oct 27 19:18:03]<br/>
-author-[Kwon,] date-[2020 Tue Oct 27 19:16:39]<br/>
-author-[chullino] date-[2020 Tue Oct 27 18:55:45]<br/>
-author-[chullino] date-[2020 Tue Oct 27 18:14:41]<br/>
-author-[chullino] date-[2020 Tue Oct 27 17:07:34]<br/>
+
 ### 09/21/2020, version 1.0.
 ### 10/17/2020, version 1.1. Add user stories, Update UI Requirements, Add TOC
 
