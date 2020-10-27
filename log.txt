@@ -1,12 +1,12 @@
-commit 2d2658f5eeafaae7dabf7984305cecf65f4364fd
-Author: chullino <40787830+chullino@users.noreply.github.com>
-Date:   Tue Oct 27 18:55:45 2020 +0900
+commit eeba299efea82023ffda8c76f66d3a950d3654f0
+Author: Kwon, Sunbin <57449195+kwonsunbin@users.noreply.github.com>
+Date:   Tue Oct 27 19:16:39 2020 +0900
 
     Updated Design and Planning (markdown)
 
- Design-and-Planning.md            | 133 ++++++
+ Design-and-Planning.md            | 209 ++++++++
  Home.md                           |   5 +
  Proposal.md                       |   1 +
- Requirements-and-Specification.md | 984 ++++++++++++++++++++++++++++++++++++++
+ Requirements-and-Specification.md | 985 ++++++++++++++++++++++++++++++++++++++
  log.txt                           |  12 +
- 5 files changed, 1135 insertions(+)
+ 5 files changed, 1212 insertions(+)
