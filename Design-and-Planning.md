@@ -128,7 +128,82 @@ TODO
 # Design Details
 
 # Implementation Plan
+Features that must be implemented are separated in a few of main categories. Each of our team member will be responsible for one of these main categories of features in every sprint. The given part of each member is rotated for every sprint, since we want to make our all team members to deeply understand our overall implementation and the system architecture.
+
+Choi - Linbeom Choi
+Dong - Dongmin Kim
+Kwon - Sunbin Kwon
+Kyung - Kyunghawn Kim 
+
+# Front-end
+|Tasks|Time(days)|Difficulty(1 to 5)|Sprint(2,3,4,5)|Expected Challenge|Assigned to|
+|----------|--|--|--|-----|--|
+|implement 'home' page|3|3|2|web IDE import, include testing component|Kwon|
+|implement 'sign in' page|1|2|2|| Kyung|
+|implement 'sign up' page|1|2|2|| Kyung|
+|implement navigation bar|1|2|2|router should work correctly| Kwon|
+|implement 'group analysis' page|2|3|4|include 'group member' component|Choi|
+|implement 'group member' component|1|2|3||Choi|
+|implement 'managing group' page|2|3|4||Kyung|
+|implement 'private message' page|2|3|4|include 'message' component|Kwon|
+|implement 'message' component|1|2|3||Kwon|
+|implement 'test result' page|2|3|4|include 'pentagon graph' component| Dong|
+|implement 'pentagone graph' component|1|2|3||Dong|
+|implement 'my page' page|2|3|2|include 'tried problems', 'info', 'settings' component|Choi|
+|implement 'my page's components" |3|3|4||Kyung|
+|implement 'authentication' page|2|3|4|import Email Auth|Dong|
+|implement 'find teammates' page|2|3|2|include 'coder' component|Kwon|
+|implement 'user info' page|2|3|2||Choi|
+
+
+# Back-end
+Tasks|Time(days)|Difficulty(1 to 5)|Sprint(2,3,4,5)|Expected Challenge|Assigned to|
+|------|---|---|---|---|--|
+|implement 'user' model-view|3|3|3|login&session functionality, dealing csrf token and security problems|Dong|
+|implement 'group' model-view|3|3|3|implement connecting user using foreign keys|Kwon|
+|implement 'problem' model-view|3|2|3|providing personalized solution |Kyung|
+|implement 'chat' model-view|3|3|3|Each user has their personal chat & public chat room |Kwon|
+|implement 'report' model-view|3|3|3|sending MBTI test's solution of coder to our model, getting output from model after processed |Choi|
+|Django Admin Settings|1|2|3|should include all models so that we can visually check|Kyung|
+
+
+# ML Feature
+Tasks|Time(days)|Difficulty(1 to 5)|Sprint(2,3,4,5)|Expected Challenge|Assigned to|
+|------|---|---|---|---|--|
+|data crawling|2|3|2||Kwon|
+|integration of each classification model|3|3|4||Dong|
+|'algorithm complexity' binary classification model|3|4|3|model construct, train, & test |Choi|
+|'keyboard input' binary classification model|3|4|3|model construct, train, & test |Kwon|
+|'style' binary classification model|3|4|3|model construct, train, & test |Dong|
+|'human vs computer efficiency' binary classification model|3|4|3|model construct, train, & test |Kyung|
+|make pipeline (server API)|5|4|3,4|get MBTI test result from Analysis model, feed coder's MBTI test result into trained model, send back output of model |Kwon|
+
+
+
 
 # Testing Plan
+## Unit Testing
+
+All modules for front-end(components, containers, action creators, router and reducers) and back-end(urls, views, and models) are going to be tested. These tests should reach coverage of 90% by the end of every sprint .
+
+- Front-end(React): Jest & Enzyme 
+- Back-end(Django): Python unit test
+
+## Functional Testing
+
+All of our RESTful APIs are going to be tested. Functional testing would be started when every implementation and unit testing is done.
+
+- Front-end(React): Jest & Enzyme 
+- Back-end(Django): Python unit test
+
+## Acceptance & Integration Testing
+
+All user interfaces and scenarios(written in the Requirements and Specification document) are going to be tested. 
+
+- Travis CI
+
+# Deployment Plan
+We are going to deploy our app using AWS Code Deploy.
+- AWS Code Deploy
 
 # Registering Issues
