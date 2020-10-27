@@ -1,7 +1,7 @@
 # Revision History
 
 # System Architecture
-writing
+writing things
 
 # Design Details
 
