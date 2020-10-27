@@ -9,7 +9,6 @@ author-[chullino] date-[2020 Tue Oct 27 17:07:34]<br/>
 author-[chullino] date-[2020 Tue Oct 27 15:40:24]<br/>
 author-[chullino] date-[2020 Tue Oct 27 15:00:33]<br/>
 
-
 # System Architecture
 
 To give a brief introduction of our architecture, we offer two different approaches. 
