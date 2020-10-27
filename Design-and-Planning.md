@@ -6,7 +6,72 @@ author-[chullino] date-[2020 Tue Oct 27 15:00:33]
 
 # System Architecture
 
-The overall system architecture of CodingMBTI is represented as follows. Before we introduce our system architecture in detail, we would like to present our server's achievements. The CodingMBTI server achieved three main goals.
+To give a brief introduction of our architecture, we offer two different approaches. 
+
+**The First Approach is the Interactions Between Components.**
+  - We introduce major interfaces and interactions between components in a form of the client-server sequence diagram.
+  - You can understand how users can interact with our system.
+
+**The second Approach is the Specific Details Of Each Component.**
+  - We introduce the specific achievements of our frontend, backend, and ML server component itself.
+  - You can understand how our server component is configured.
+
+
+## The First Approach: 3 types of Interactions Between Components
+
+We defined three types of User; Coder, Manager, and Researcher. 
+
+- Coder,
+  - comes to get an analysis of their code.
+- Manager,
+  - comes to get an analysis of the Coder group which he/she is managing.
+- Researcher,
+  - comes to get data of coders.
+
+The Client-Server interaction diagrams for each type are represented as follows.
+
+***
+
+### (type - 1) Coder
+
+- Coder type of user writes code in the web IDE we offer.
+
+- When the Coder submits his/her code, 
+    - the external IDE server checks if the code is valid and compiled without error. 
+      - If there is no error, then the code scripts are sent to the backend server.
+        - The Backend server saves the log of the coder, then sends it to the ML server for analysis.
+        - The ML server analyze codes, and then sends back to the Backend server, to the backend server can save.
+        - The Backend server then returns the analysis to the client.
+      - If there is an error, then the Coder sees an error logs why the compiling process failed.
+
+
+![Sequence diagram](https://user-images.githubusercontent.com/40787830/97277747-36d6f300-187c-11eb-99c2-6f9b57dc7670.png)
+
+***
+
+### (type - 2) Manager
+
+- Manager type of user manages a group of the Coders.
+
+- When the Manager accesses the group analysis, 
+
+
+***
+
+### (type - 3) Researcher
+
+- Researcher type of user can access the raw data of our service.
+
+- When the Researcher accesses the research center,
+
+
+***
+
+## The second Approach: Specific Details Of Each Component.
+
+The system architecture of CodingMBTI contains three major components, and one external minor component. The three major components are the Frontend, Backend, and ML server. The one minor component is External Web IDE Server. Because the minor component is exploited as an External API and not developed by ourselves, we are going to introduce only the three major components in detail.
+
+we would like to present our server's achievements. The CodingMBTI server achieved three main goals.
 
 1. **reproducibility**
     - _In All Of The Frontend, Backend, ML server,_
@@ -39,9 +104,7 @@ TODO
 2.  어떤 방식으로 유저와 interact하나?
    - 코드 writing IDE
    - 비슷한 유저 찾기
-3.  UML Diagram
 4.  Try to use standard architectural elements (e.g., pipe-and-filter, client-server, event-based, model-view-controller).
-5.  Make sure to describe the major interfaces between components.
 
 ![Full Architecture](https://user-images.githubusercontent.com/40787830/97268974-1739cd80-1870-11eb-80c3-0f8eb2017cd4.jpg)
 
