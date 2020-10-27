@@ -1,0 +1,11 @@
+commit d603c44eeb93805f2c379c70af490c68df5efd59
+Author: chullino <40787830+chullino@users.noreply.github.com>
+Date:   Tue Oct 27 14:37:39 2020 +0900
+
+    Updated Design and Planning (markdown)
+
+ Design-and-Planning.md            |  12 +
+ Home.md                           |   5 +
+ Proposal.md                       |   1 +
+ Requirements-and-Specification.md | 982 ++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 1000 insertions(+)
