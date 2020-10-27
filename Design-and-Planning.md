@@ -1,5 +1,6 @@
 # Revision History
 
+[author[chullino] updated wiki at date[2020 Wed Oct 28 02:38:49]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/975429ccc8eae78a517d5d12732a79f20c105578)<br/>
 author-[chullino] date-[2020 Wed Oct 28 01:46:22]<br/>
 author-[Kwon,] date-[2020 Tue Oct 27 19:22:22]<br/>
 author-[Kwon,] date-[2020 Tue Oct 27 19:18:03]<br/>
