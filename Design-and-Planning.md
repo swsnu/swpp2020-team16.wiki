@@ -17,69 +17,17 @@ author-[chullino] date-[2020 Tue Oct 27 15:00:33]<br/>
 
 To give a brief introduction of our architecture, we offer two different approaches. 
 
-**The First Approach is the Interactions Between Components.**
-  - We introduce major interfaces and interactions between components in a form of the client-server sequence diagram.
-  - You can understand how users can interact with our system.
+**The First Approach is the bird's-eye view.**
+  - We introduce major interfaces and interactions between components in a form of the AWS Cloudcroft diagram.
+  - You can understand how the whole system is configured.
 
-**The second Approach is the Specific Details Of Each Component.**
-  - We introduce the specific achievements of our frontend, backend, and ML server component itself.
-  - You can understand how our server component is configured.
+**The Second Approach is a detailed view.**
+  - We introduce the specific achievements of our frontend and backend server component itself.
+  - You can understand how our specific EC2 backend/frontend server component is configured.
 
+## The First Approach: the bird's-eye view
 
-## The First Approach: 3 types of Interactions Between Components
-
-
-We defined three types of User; Coder, Manager, and Researcher. 
-
-- Coder,
-  - comes to get an analysis of their code.
-- Manager,
-  - comes to get an analysis of the Coder group which he/she is managing.
-- Researcher,
-  - comes to get data of coders.
-
-The Client-Server interaction diagrams for each type are represented as follows.
-
-***
-
-### (type - 1) Coder
-
-- Coder type of user writes code in the web IDE we offer.
-
-- When the Coder submits his/her code, 
-    - the external IDE server checks if the code is valid and compiled without error. 
-      - If there is no error, then the code scripts are sent to the backend server.
-        - The Backend server saves the log of the coder, then sends it to the ML server for analysis.
-        - The ML server analyze codes, and then sends back to the Backend server, to the backend server can save.
-        - The Backend server then returns the analysis to the client.
-      - If there is an error, then the Coder sees an error logs why the compiling process failed.
-
-
-![Sequence diagram](https://user-images.githubusercontent.com/40787830/97277747-36d6f300-187c-11eb-99c2-6f9b57dc7670.png)
-
-***
-
-### (type - 2) Manager
-
-- Manager type of user manages a group of the Coders.
-
-- When the Manager accesses the group analysis, 
-
-
-***
-
-### (type - 3) Researcher
-
-- Researcher type of user can access the raw data of our service.
-
-- When the Researcher accesses the research center,
-
-
-***
-
-## The second Approach: Specific Details Of Each Component.
-
-The system architecture of CodingMBTI contains two major components and one external minor component. The two major components are the frontend server and the backend server. Each is set up in an independent EC2 Server. The one minor component is External Web IDE Server. Because the minor component is exploited as an External API and not developed by ourselves, we are going to introduce only the two major components in detail.
+The system architecture of CodingMBTI contains two major components and one external minor component. The two major components are the frontend server and the backend server. Each is set up in an independent EC2 instance. The one minor component is External Web IDE Server. Because the minor component is exploited as an External API and not developed by ourselves, we are going to introduce only the two major components and its interactions in detail.
 
 The whole system architecture is configured as below.
 
@@ -111,7 +59,9 @@ Let's look at the interactions between each component of architecture.
     - (2) **the S3**, 
       - to enable the EC2's AWS CodeDeploy service to receive newly pushed source codes.
 
-Let's have a closer look inside frontend/backend EC2 instances.
+## The Second Approach: a detailed view of frontend and backend server instances.
+Let's have a closer look inside frontend/backend EC2 instances. Each of the frontend/backend EC2 instances is configured to achieve three important goals; Reproducibility, Scalability, and Resiliency.
+
 
 ![Full Architecture](https://user-images.githubusercontent.com/40787830/97359070-8b5f8a00-18df-11eb-879b-44157fa12469.png)
 
@@ -129,14 +79,60 @@ Each of the frontend/backend EC2 instances is configured to achieve three import
     - _In All of the frontend and backend server,_
       - We exploited **blue-green deployment technique** to reduce server downtime.
 
-If you are curious about how these achievements could be made, Let's do the deep-dive into the design details.
-
-## 
-
 # Design Details
+## 3 types of User
+
+We defined three types of User; Coder, Manager, and Researcher. 
+
+- Coder,
+  - comes to get an analysis of their code.
+- Manager,
+  - comes to get an analysis of the Coder group which he/she is managing.
+- Researcher,
+  - comes to get data of Coders.
+
+The Client-Server interaction diagrams for each type are represented as follows.
+
+***
+
+### (type - 1) Coder
+
+- Coder type of user writes code in the web IDE we offer.
+
+- When the Coder submits his/her code, 
+    - the external Web IDE server checks if the code is valid and compiled without error. 
+      - If there is no error, then the code scripts are sent to the backend server.
+        - The Backend server saves the log of the coder, then sends it to the ML server for analysis.
+        - The ML server analyze codes, and then sends back to the Backend server, to the backend server can save.
+        - The Backend server then returns the analysis to the client.
+      - If there is an error, then the Coder sees an error logs why the compiling process failed.
+
+
+![Sequence diagram](https://user-images.githubusercontent.com/40787830/97277747-36d6f300-187c-11eb-99c2-6f9b57dc7670.png)
+
+***
+
+### (type - 2) Manager
+
+- Manager type of user manages a group of the Coders.
+
+- When the Manager accesses the group page, 
+
+
+***
+
+### (type - 3) Researcher
+
+- Researcher type of user can access the raw data of our service.
+
+- When the Researcher accesses the research page,
+
+
+***
+
 
 # Implementation Plan
-Features that must be implemented are separated in a few of main categories. Each of our team member will be responsible for one of these main categories of features in every sprint. The given part of each member is rotated for every sprint, since we want to make our all team members to deeply understand our overall implementation and the system architecture.
+Features that must be implemented are separated into a few main categories. Each of our team members will be responsible for one of these main categories of features in every sprint. The given part of each member is rotated for every sprint since we want to make our all team members to deeply understand our overall implementation and the system architecture.
 
 Choi - Linbeom Choi
 Dong - Dongmin Kim
@@ -192,7 +188,7 @@ Tasks|Time(days)|Difficulty(1 to 5)|Sprint(2,3,4,5)|Expected Challenge|Assigned 
 # Testing Plan
 ## Unit Testing
 
-All modules for front-end(components, containers, action creators, router and reducers) and back-end(urls, views, and models) are going to be tested. These tests should reach coverage of 90% by the end of every sprint .
+All modules for front-end(components, containers, action creators, router and reducers) and back-end(urls, views, and models) are going to be tested. These tests should reach coverage of 90% by the end of every sprint.
 
 - Front-end(React): Jest & Enzyme 
 - Back-end(Django): Python unit test
@@ -211,7 +207,9 @@ All user interfaces and scenarios(written in the Requirements and Specification 
 - Travis CI
 
 # Deployment Plan
-We are going to deploy our app using AWS Code Deploy.
+We are going to deploy our app using AWS Code Deploy. Using Travis CI trigger event, AWS Code Deploy is automated.
+
+- Travis CI
 - AWS Code Deploy
 
 # Registering Issues
