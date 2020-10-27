@@ -32,7 +32,11 @@ The system architecture of CodingMBTI contains two major components and one exte
 
 The whole system architecture is configured as below.
 
+***
+
 ![Web App Reference Architecture (1)](https://user-images.githubusercontent.com/40787830/97357704-8c8fb780-18dd-11eb-9176-0910df533371.png)
+
+***
 
 Let's look at the interactions between each component of architecture.
 
@@ -63,8 +67,11 @@ Let's look at the interactions between each component of architecture.
 ## The Second Approach: a detailed view of frontend and backend server instances.
 Let's have a closer look inside frontend/backend EC2 instances. Each of the frontend/backend EC2 instances is configured to achieve three important goals; Reproducibility, Scalability, and Resiliency.
 
+***
 
 ![Full Architecture](https://user-images.githubusercontent.com/40787830/97359070-8b5f8a00-18df-11eb-879b-44157fa12469.png)
+
+***
 
 Each of the frontend/backend EC2 instances is configured to achieve three important goals.
 
