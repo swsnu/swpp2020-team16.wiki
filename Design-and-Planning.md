@@ -38,7 +38,7 @@ TODO
 2.  어떤 방식으로 유저와 interact하나?
    - 코드 writing IDE
    - 비슷한 유저 찾기
-3.  UML
+3.  UML Diagram
 4.  Try to use standard architectural elements (e.g., pipe-and-filter, client-server, event-based, model-view-controller).
 5.  Make sure to describe the major interfaces between components.
 
