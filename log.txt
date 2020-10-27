@@ -1,13 +1,13 @@
-commit 5d104b9d0fba87293529d29e7df61116218793cc
+commit 3ab7f9cae739beb85e07e1bc2e1722794331b5b6
 Author: GitHub Action <action@github.com>
-Date:   Tue Oct 27 05:41:28 2020 +0000
+Date:   Tue Oct 27 05:41:46 2020 +0000
 
     update revision history
 
- Design-and-Planning.md            |  25 +
+ Design-and-Planning.md            |  26 +
  Home.md                           |   5 +
  Proposal.md                       |   1 +
  Requirements-and-Specification.md | 982 ++++++++++++++++++++++++++++++++++++++
  log.txt                           |  13 +
  string.txt                        |   1 +
- 6 files changed, 1027 insertions(+)
+ 6 files changed, 1028 insertions(+)
