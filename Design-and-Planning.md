@@ -7,7 +7,6 @@ author-[chullino] date-[2020 Tue Oct 27 18:14:41]<br/>
 author-[chullino] date-[2020 Tue Oct 27 17:07:34]<br/>
 author-[chullino] date-[2020 Tue Oct 27 15:40:24]<br/>
 author-[chullino] date-[2020 Tue Oct 27 15:00:33]<br/>
-author-[kwonsunbin] date-[2020 Tue Oct 27 19:17:33]
 
 
 # System Architecture
