@@ -78,56 +78,57 @@ The Client-Server interaction diagrams for each type are represented as follows.
 
 ## The second Approach: Specific Details Of Each Component.
 
-The system architecture of CodingMBTI contains three major components, and one external minor component. The three major components are the Frontend, Backend, and ML server. The one minor component is External Web IDE Server. Because the minor component is exploited as an External API and not developed by ourselves, we are going to introduce only the three major components in detail.
+The system architecture of CodingMBTI contains two major components and one external minor component. The two major components are the frontend server and the backend server. Each is set up in an independent EC2 Server. The one minor component is External Web IDE Server. Because the minor component is exploited as an External API and not developed by ourselves, we are going to introduce only the two major components in detail.
 
-we would like to present our server's achievements. The CodingMBTI server achieved three main goals.
+The whole system architecture is configured as below.
 
-1. **reproducibility**
-    - _In All Of The Frontend, Backend, ML server,_
-      - We exploited docker service so that we can reproduce our server anytime.
-      - We documented all the annoying and teasing EC2 installing works into shell scripts.
+![Web App Reference Architecture (1)](https://user-images.githubusercontent.com/40787830/97357704-8c8fb780-18dd-11eb-9176-0910df533371.png)
 
-2. **scalability**
-    - _In All Of The Frontend, Backend, ML server,_
-      - We exploited NGINX service so that we can get concurrent requests up to 1K.
-    - _In The Backend server,_
-      - We exploited AWS Lambda service so that we can run concurrent analysis requests without any bottleneck.
-    - _In The ML server,_
-      - We exploited Elasticsearch service so that we can search and preprocess code data in blazingly fast speed.
+Let's look at the interactions between each component of architecture.
 
-3. **resiliency**
-    - _In All Of The Frontend, Backend, ML server,_
-      - We exploited blue-green deployment technique to reduce server downtime.
+- For the frontend server, 
+  - We configured,
+    - **auto-scaling-enabled ec2 instances** to run the frontend app.
+  - It interacts with,
+    - (1) **the EC2 backend server**, 
+      - to enable saving/loading clients' data.
+    - (2) **the S3**, 
+      - to enable the EC2's AWS CodeDeploy service to receive newly pushed source codes.
+    - (3) **the External Web IDE server**, 
+      - to enable code validity check whether it is compilable.
+    
 
-If you are curious about how these achievements could be made, Let's do the deep-dive into the details.
+- For the backend server, 
+  - We configured,
+    - (1) **auto-scaling-enabled ec2 instances** to run the backend app.
+    - (2) **the RDS Service** for PostgreSQL database.
+    - (3) **Elasticsearch Service** for preprocessing data from our external data source(the AIZU code problem-solving website).
+    - (4) **API Gateway & AWS Lambda Service** to ensure safe, fast, and concurrent user requests.
+  - It interacts with,
+    - (1) **the EC2 frontend server**, 
+      - to enable saving/loading clients' data.
+    - (2) **the S3**, 
+      - to enable the EC2's AWS CodeDeploy service to receive newly pushed source codes.
 
-> As the idiom tells, "The devil is in the detail".
+Let's have a closer look inside frontend/backend EC2 instances.
 
-## Full System Architecture
+![Full Architecture](https://user-images.githubusercontent.com/40787830/97359070-8b5f8a00-18df-11eb-879b-44157fa12469.png)
 
-CodingMBTI service consists of three main components: frontend, backend and ML(machine learning) server.
+Each of the frontend/backend EC2 instances is configured to achieve three important goals.
 
-TODO
-1.  어떤 방식으로 코드 분석이 가능한가?
-   - 코드 analysis
-2.  어떤 방식으로 유저와 interact하나?
-   - 코드 writing IDE
-   - 비슷한 유저 찾기
-4.  Try to use standard architectural elements (e.g., pipe-and-filter, client-server, event-based, model-view-controller).
+1. reproducibility
+    - _In All of the frontend and backend server,_
+      - We exploited **the docker service** so that we can reproduce our server anytime.
 
-![Full Architecture](https://user-images.githubusercontent.com/40787830/97268974-1739cd80-1870-11eb-80c3-0f8eb2017cd4.jpg)
+2. scalability
+    - _In All of the frontend and backend server,_
+      - We exploited **the NGINX service** so that we can get concurrent requests up to 1K.
 
-## Frontend Arthitecture
+3. resiliency
+    - _In All of the frontend and backend server,_
+      - We exploited **blue-green deployment technique** to reduce server downtime.
 
-![Frontend](https://user-images.githubusercontent.com/40787830/97268977-19039100-1870-11eb-9563-32d9cfd34191.jpg)
-
-## Backend Arthitecture
-
-![Backend](https://user-images.githubusercontent.com/40787830/97268978-1a34be00-1870-11eb-80f6-317592de6833.jpg)
-
-## ML Arthitecture
-
-![ML](https://user-images.githubusercontent.com/40787830/97268983-1b65eb00-1870-11eb-82c7-cfb8980b3d4b.jpg)
+If you are curious about how these achievements could be made, Let's do the deep-dive into the design details.
 
 ## 
 
