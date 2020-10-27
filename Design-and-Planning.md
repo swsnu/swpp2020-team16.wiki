@@ -2,4 +2,4 @@
 
 # System Architecture
 
-# 
+# Design Details
