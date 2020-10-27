@@ -1,6 +1,5 @@
 # Revision History
 
-(author[chullino] updated wiki at date[2020 Wed Oct 28 02:31:11])[https://github.com/swsnu/swpp2020-team16/wiki/Requirements-and-Specification/78458f5379d88accea36bb233868d83e0a42ef7f]<br/>
 author-[chullino] date-[2020 Wed Oct 28 01:46:22]<br/>
 author-[Kwon,] date-[2020 Tue Oct 27 19:22:22]<br/>
 author-[Kwon,] date-[2020 Tue Oct 27 19:18:03]<br/>
