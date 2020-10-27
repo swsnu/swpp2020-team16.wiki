@@ -1,12 +1,12 @@
-commit 21d45348b49310a9074c59778bc902dcf0306612
+commit 44c021a502f6d2eb118606ee616251838515a9eb
 Author: Kwon, Sunbin <57449195+kwonsunbin@users.noreply.github.com>
-Date:   Tue Oct 27 19:18:03 2020 +0900
+Date:   Tue Oct 27 19:22:22 2020 +0900
 
     Updated Design and Planning (markdown)
 
  Design-and-Planning.md            | 211 ++++++++
  Home.md                           |   5 +
  Proposal.md                       |   1 +
- Requirements-and-Specification.md | 986 ++++++++++++++++++++++++++++++++++++++
+ Requirements-and-Specification.md | 987 ++++++++++++++++++++++++++++++++++++++
  log.txt                           |  12 +
- 5 files changed, 1215 insertions(+)
+ 5 files changed, 1216 insertions(+)
