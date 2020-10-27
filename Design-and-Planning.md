@@ -25,6 +25,7 @@ To give a brief introduction of our architecture, we offer two different approac
 
 ## The First Approach: 3 types of Interactions Between Components
 
+
 We defined three types of User; Coder, Manager, and Researcher. 
 
 - Coder,
