@@ -167,11 +167,11 @@ Kyung - Kyunghawn Kim
 |implement 'message' component|1|2|3||Kwon|
 |implement 'test result' page|2|3|4|include 'pentagon graph' component| Dong|
 |implement 'pentagone graph' component|1|2|3||Dong|
-|implement 'my page' page|2|3|2|include 'tried problems', 'info', 'settings' component|Choi|
+|implement 'my page' page|2|3|3|include 'tried problems', 'info', 'settings' component|Choi|
 |implement 'my page's components" |3|3|4||Kyung|
 |implement 'authentication' page|2|3|4|import Email Auth|Dong|
-|implement 'find teammates' page|2|3|2|include 'coder' component|Kwon|
-|implement 'user info' page|2|3|2||Choi|
+|implement 'find teammates' page|2|3|3|include 'coder' component|Kwon|
+|implement 'user info' page|2|3|3||Choi|
 
 
 # Back-end
