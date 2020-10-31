@@ -1,22 +1,6 @@
 # Revision History
 
-[author[ddongminstar] updated wiki at date[2020 Sat Oct 31 12:39:01]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/8f38a85af2fa1f7c95999ced809663ac1836299b)<br/>
-[author[qwerq123456] updated wiki at date[2020 Sat Oct 31 12:26:30]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/237fc1581f7c56b5f06745c16f8cb8d7c6833aff)<br/>
-[author[Kwon,] updated wiki at date[2020 Wed Oct 28 22:41:09]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/000ba4545136176256b1030e00910779485e1f97)<br/>
-[author[ddongminstar] updated wiki at date[2020 Wed Oct 28 13:06:32]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/55d5c9b584d09194881e7f1f1aec9fc9cf2bfa6a)<br/>
-[author[chullino] updated wiki at date[2020 Wed Oct 28 06:39:48]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/de85b774c7bce67412d73b3c3d7cc3d855798750)<br/>
-[author[chullino] updated wiki at date[2020 Wed Oct 28 06:27:02]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/e715ddfcdcc20f621a9496cec2e1422796d3de85)<br/>
-[author[chullino] updated wiki at date[2020 Wed Oct 28 06:07:28]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/a4025ac710d222d3263318df0382bf4c54465182)<br/>
-[author[chullino] updated wiki at date[2020 Wed Oct 28 02:38:49]](https://github.com/swsnu/swpp2020-team16/wiki/Design-and-Planning/975429ccc8eae78a517d5d12732a79f20c105578)<br/>
-author-[chullino] date-[2020 Wed Oct 28 01:46:22]<br/>
-author-[Kwon,] date-[2020 Tue Oct 27 19:22:22]<br/>
-author-[Kwon,] date-[2020 Tue Oct 27 19:18:03]<br/>
-author-[Kwon,] date-[2020 Tue Oct 27 19:16:39]<br/>
-author-[chullino] date-[2020 Tue Oct 27 18:55:45]<br/>
-author-[chullino] date-[2020 Tue Oct 27 18:14:41]<br/>
-author-[chullino] date-[2020 Tue Oct 27 17:07:34]<br/>
-author-[chullino] date-[2020 Tue Oct 27 15:40:24]<br/>
-author-[chullino] date-[2020 Tue Oct 27 15:00:33]<br/>
+**Rev. 1.0 (2020 Sat Oct 31) - initial version**
 
 
 # System Architecture
@@ -538,22 +522,13 @@ Each of the frontend/backend EC2 instances is configured to achieve three import
 
   - Else Alert “You should test your coding style first”
 
-## 3 types of User
+## Client-Server interaction diagram for Users
 
-We defined three types of User; Coder, Manager, and Researcher. 
-
-- Coder,
-  - comes to get an analysis of their code.
-- Manager,
-  - comes to get an analysis of the Coder group which he/she is managing.
-- Researcher,
-  - comes to get data of Coders.
-
-The Client-Server interaction diagrams for each type are represented as follows.
+We defined client-server interaction diagram. The Client-Server interaction diagram for User is represented as follows.
 
 ***
 
-### (type - 1) Coder
+### When Coder comes, 
 
 - Coder type of user writes code in the web IDE we offer.
 
@@ -568,22 +543,6 @@ The Client-Server interaction diagrams for each type are represented as follows.
 
 ![Sequence diagram](https://user-images.githubusercontent.com/40787830/97277747-36d6f300-187c-11eb-99c2-6f9b57dc7670.png)
 
-***
-
-### (type - 2) Manager
-
-- Manager type of user manages a group of the Coders.
-
-- When the Manager accesses the group page, 
-
-
-***
-
-### (type - 3) Researcher
-
-- Researcher type of user can access the raw data of our service.
-
-- When the Researcher accesses the research page,
 
 ## Entity Relation Diagram
 ![ER](https://user-images.githubusercontent.com/62166790/97770361-e4e0e680-1b75-11eb-8d6c-1e7c71310ddd.jpg)
