@@ -585,8 +585,7 @@ The Client-Server interaction diagrams for each type are represented as follows.
 - When the Researcher accesses the research page,
 
 ## Entity Relation Diagram
-![er](https://user-images.githubusercontent.com/62166790/97389591-09428600-191e-11eb-9951-298457bd6c6b.png)
-
+![ER](https://user-images.githubusercontent.com/62166790/97770361-e4e0e680-1b75-11eb-8d6c-1e7c71310ddd.jpg)
 ## REST API Spec
 [v1.0.0](https://app.swaggerhub.com/apis-docs/ddongminstar/coding-mbti/1.0.0)
 ***
